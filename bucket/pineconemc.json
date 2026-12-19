@@ -1,10 +1,10 @@
 {
-    "version": "11.1.2",
+    "version": "12.0.0",
     "description": "Custom Minecraft launcher based on PrismLauncher, with Ely.by authentication support (PineconeMC)",
     "homepage": "https://github.com/ElyPrismLauncher/Launcher",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/ElyPrismLauncher/Launcher/releases/download/11.1.2/PineconeMC-Windows-MSVC-Setup-11.1.2.exe",
-    "hash": "edee94ec8fec0c02efbb1b02d5e4ea5c56eaff4597b02575f577a68df1f9d856",
+    "url": "https://github.com/ElyPrismLauncher/Launcher/releases/download/12.0.0/PineconeMC-Windows-MSVC-Setup-12.0.0.exe",
+    "hash": "56db3a90d2a7ac884d6e7107f50459405718433477f6e985da275b8d3d87870c",
     "installer": {
         "script": [
             "Start-Process -FilePath \"$dir\\$fname\" -Wait",
